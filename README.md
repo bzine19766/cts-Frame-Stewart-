@@ -1,10 +1,12 @@
 # cts-Frame-Stewart-
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25230019.svg)](https://doi.org/10.5281/zenodo.25230019)
+
 Code, data and Isabelle/HOL session for the manuscript
 
 > Zine El Abidine Bouneb and Jim Woodcock, *Configuration Transition Systems for Exact Search: An Application to the Frame–Stewart Conjecture* (manuscript in preparation for *Theoretical Computer Science*).
 
-The manuscript itself (LaTeX source and PDF) is not part of this repository.
+The manuscript itself (LaTeX source and PDF) is not part of this repository. The version used in the paper is release `v1.0`, archived on Zenodo: [10.5281/zenodo.25230019](https://doi.org/10.5281/zenodo.25230019).
 
 ## Contents
 
