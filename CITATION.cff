@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "cts-Frame-Stewart: code, data and Isabelle/HOL session for Configuration Transition Systems for Exact Search: An Application to the Frame–Stewart Conjecture"
+type: software
+license: MIT
+repository-code: "https://github.com/bzine19766/cts-Frame-Stewart-"
+authors:
+  - family-names: Bouneb
+    given-names: Zine El Abidine
+    affiliation: University of Oum El Bouaghi
+    orcid: "https://orcid.org/0000-0001-6281-3515"
+  - family-names: Woodcock
+    given-names: Jim
+    affiliation: University of York
+    orcid: "https://orcid.org/0000-0001-7955-2702"
