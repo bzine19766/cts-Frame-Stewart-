@@ -1,0 +1,17 @@
+(* Standalone Isabelle development accompanying the paper
+   "Configuration Transition Systems for Exact Search: An Application to the Frame-Stewart Conjecture".
+   Parent session: HOL-Library only.  No dependency on the general CTS sessions (CTS_Base etc.). *)
+
+session FrameStewart_CTS = "HOL-Library" +
+  description "Minimal CTS base (verbatim extract of CTS_Base) and the multi-peg Tower of Hanoi:
+    physical, layered and budget CTS; Tier 1: connectivity, projected lower bounds, two levels."
+  options [document = false, timeout = 1200]
+  theories
+    Hanoi_CTS_Base
+    Hanoi_Physical
+    Hanoi_Layered
+    Hanoi_Budget
+    Hanoi_Connect
+    Hanoi_Projection
+    Hanoi_TwoLevel
+    Hanoi_Main

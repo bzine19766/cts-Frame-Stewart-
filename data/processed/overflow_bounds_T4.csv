@@ -1,0 +1,100 @@
+alg,p,n,N,visited,M,q,runtime_checks,bM_le_2^64-1,qM2_le_2^128-1
+B,4,2,2,4,1,2.0,safe64=yes sum128=ok,True,True
+B,4,3,2,10,1,2.0,safe64=yes sum128=ok,True,True
+B,4,4,22,52,3,6.0,safe64=yes sum128=ok,True,True
+B,4,5,40,148,4,8.0,safe64=yes sum128=ok,True,True
+B,4,6,18,370,14,2.0,safe64=yes sum128=ok,True,True
+B,4,7,2468,1690,46,4.0,safe64=yes sum128=ok,True,True
+B,4,8,11698,5518,114,4.0,safe64=yes sum128=ok,True,True
+B,4,9,11426,16444,761,4.0,safe64=yes sum128=ok,True,True
+B,4,10,2178,39754,983,2.0,safe64=yes sum128=ok,True,True
+B,4,11,74056628,197182,12345,4.0,safe64=yes sum128=ok,True,True
+B,4,12,1617066802,709090,135130,4.0,safe64=yes sum128=ok,True,True
+B,4,13,2937460402,1918594,1420325,4.0,safe64=yes sum128=ok,True,True
+B,4,14,1442154962,5073850,6944121,4.0,safe64=yes sum128=ok,True,True
+B,4,15,47706912,12901264,59153311,2.0,safe64=yes sum128=ok,True,True
+B,4,16,77187607256997410,64287334,2557832821,4.0,safe64=yes sum128=ok,True,True
+B,4,17,40456181993417128436,255103138,148173798178,4.0,safe64=yes sum128=ok,True,True
+B,4,18,186222437457823940850,813860860,12252750291540,4.0,safe64=yes sum128=ok,True,True
+B,4,19,183475757493414426834,2133548752,629596057851832,4.0,safe64=yes sum128=ok,True,True
+B,5,2,3,5,1,3.0,safe64=yes sum128=ok,True,True
+B,5,3,6,17,1,6.0,safe64=yes sum128=ok,True,True
+B,5,4,6,49,3,6.0,safe64=yes sum128=ok,True,True
+B,5,5,342,365,12,36.0,safe64=yes sum128=ok,True,True
+B,5,6,6570,1657,21,114.0,safe64=yes sum128=ok,True,True
+B,5,7,32598,5941,62,204.0,safe64=yes sum128=ok,True,True
+B,5,8,59994,19469,342,150.0,safe64=yes sum128=ok,True,True
+B,5,9,45954,60865,927,48.0,safe64=yes sum128=ok,True,True
+B,5,10,12150,161713,6570,6.0,safe64=yes sum128=ok,True,True
+B,5,11,76962204,990677,70329,18.0,safe64=yes sum128=ok,True,True
+B,5,12,41882570370,4721977,395682,30.0,safe64=yes sum128=ok,True,True
+B,5,13,5672071914930,18219557,2271927,42.0,safe64=yes sum128=ok,True,True
+B,5,14,175281512672466,65386273,15036495,48.0,safe64=yes sum128=ok,True,True
+B,5,15,1331057688943140,224874749,140750656,48.0,safe64=yes sum128=ok,True,True
+B,6,2,4,6,1,4.0,safe64=yes sum128=ok,True,True
+B,6,3,12,26,1,12.0,safe64=yes sum128=ok,True,True
+B,6,4,24,96,4,24.0,safe64=yes sum128=ok,True,True
+B,6,5,24,316,7,24.0,safe64=yes sum128=ok,True,True
+B,6,6,4872,3056,33,240.0,safe64=yes sum128=ok,True,True
+B,6,7,431064,20056,159,1320.0,safe64=yes sum128=ok,True,True
+B,6,8,14104656,101656,684,4800.0,safe64=yes sum128=ok,True,True
+B,6,9,189805752,442286,3000,11304.0,safe64=yes sum128=ok,True,True
+B,6,10,1197273312,1778516,12168,15264.0,safe64=yes sum128=ok,True,True
+B,6,11,3929952816,6778906,142056,12216.0,safe64=yes sum128=ok,True,True
+B,6,12,6866011008,23285626,1086666,5976.0,safe64=yes sum128=ok,True,True
+B,6,13,6380353800,73991686,8159472,1800.0,safe64=yes sum128=ok,True,True
+B,6,14,2956046400,230880826,41969916,312.0,safe64=yes sum128=ok,True,True
+C,4,2,2,4,1,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,4,3,2,10,1,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,4,4,22,37,3,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,4,5,40,82,3,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,4,6,18,49,3,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,4,7,2468,208,35,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,4,8,11698,430,68,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,4,9,11426,490,68,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,4,10,2178,235,33,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,4,11,74056628,1129,6085,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,4,12,1617066802,2731,27776,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,4,13,2937460402,3856,27776,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,4,14,1442154962,31357,26405,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,4,15,47706912,113998,79525,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,4,16,77187607256997410,2149144,196453057,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,4,17,40456181993417128436,15867778,4493272437,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,4,18,186222437457823940850,74175475,45773562281,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,4,19,183475757493414426834,244809898,6106153917674,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,4,20,37673550368254643922,644774767,151099829769036,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,4,21,41235946456320000,1460847214,2806229870360860,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,5,2,3,5,1,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,5,3,6,17,1,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,5,4,6,41,1,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,5,5,342,249,6,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,5,6,6570,937,21,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,5,7,32598,2345,54,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,5,8,59994,2681,54,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,5,9,45954,1321,54,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,5,10,12150,369,45,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,5,11,76962204,2517,3528,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,5,12,41882570370,65569,70803,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,5,13,5672071914930,512157,879198,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,5,14,175281512672466,2340249,4975896,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,5,15,1331057688943140,7961489,15036495,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,5,16,3932996300996364,22140161,84941151,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,5,17,4800890037936006,55520829,282022197,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,5,18,2466269933375736,131500117,1211400891,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,5,19,462094552684206,297510849,3650300220,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,5,20,25124798813400,640710321,13049933388,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,6,2,4,6,1,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,6,3,12,26,1,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,6,4,24,86,1,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,6,5,24,206,1,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,6,6,4872,1951,10,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,6,7,431064,11396,72,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,6,8,14104656,47101,357,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,6,9,189805752,138406,1269,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,6,10,1197273312,245226,3078,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,6,11,3929952816,425826,7290,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,6,12,6866011008,677471,7290,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,6,13,6380353800,1125921,16470,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,6,14,2956046400,2056541,38430,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,6,15,535815000,4110276,43470,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)
+C,6,16,74653185853800,68349751,15445797,,safe64=yes sum128=ok exit=0,True,n/a (q not logged)

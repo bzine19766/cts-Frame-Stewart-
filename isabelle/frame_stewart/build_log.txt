@@ -1,0 +1,37 @@
+Started at Thu Dec 3 13:12:01 GMT+1 2026 (polyml-5.9.2_x86_64_32-windows on DESKTOP-QRJLT5R)
+ISABELLE_TOOL_JAVA_OPTIONS="-Djava.awt.headless=true -Xms512m -Xmx4g -Xss16m"
+ISABELLE_BUILD_OPTIONS=""
+
+ML_PLATFORM="x86_64_32-windows"
+ML_HOME="/cygdrive/d/isabelle/Isabelle2025-2/contrib/polyml-5.9.2-2/x86_64_32-windows"
+ML_SYSTEM="polyml-5.9.2"
+ML_OPTIONS="--minheap 500"
+
+Session Pure/Pure
+Session Misc/Tools
+Session HOL/HOL (main)
+Session HOL/HOL-Library (main timing)
+Session Unsorted/FrameStewart_CTS
+Cleaned FrameStewart_CTS
+Running FrameStewart_CTS ...
+FrameStewart_CTS: theory FrameStewart_CTS.Hanoi_CTS_Base
+FrameStewart_CTS: theory FrameStewart_CTS.Hanoi_Physical
+FrameStewart_CTS: theory FrameStewart_CTS.Hanoi_Connect
+FrameStewart_CTS: theory FrameStewart_CTS.Hanoi_Layered
+FrameStewart_CTS: theory FrameStewart_CTS.Hanoi_Budget
+FrameStewart_CTS: theory FrameStewart_CTS.Hanoi_CTS_Base 100% (3.252s cumulated time)
+FrameStewart_CTS: theory FrameStewart_CTS.Hanoi_Projection
+FrameStewart_CTS: theory FrameStewart_CTS.Hanoi_TwoLevel
+FrameStewart_CTS: theory FrameStewart_CTS.Hanoi_Physical 100% (1.689s cumulated time)
+FrameStewart_CTS: theory FrameStewart_CTS.Hanoi_Main
+FrameStewart_CTS: theory FrameStewart_CTS.Hanoi_Layered 100% (0.979s cumulated time)
+FrameStewart_CTS: theory FrameStewart_CTS.Hanoi_Connect 100% (1.417s cumulated time)
+FrameStewart_CTS: theory FrameStewart_CTS.Hanoi_Budget 100% (1.639s cumulated time)
+FrameStewart_CTS: theory FrameStewart_CTS.Hanoi_Projection 100% (9.810s cumulated time)
+FrameStewart_CTS: theory FrameStewart_CTS.Hanoi_TwoLevel 100% (2.192s cumulated time)
+FrameStewart_CTS: theory FrameStewart_CTS.Hanoi_Main 100% (0.405s cumulated time)
+Timing FrameStewart_CTS (2 threads, 13.304s elapsed time, 17.156s cpu time, 0.438s GC time, factor 1.29)
+Finished FrameStewart_CTS (0:00:17 elapsed time)
+
+Finished at Thu Dec 3 13:12:33 GMT+1 2026
+0:00:31 elapsed time

@@ -1,0 +1,27 @@
+p  n    H  F_p(n)  H_paper         N  N_paper  result
+4  1     1       1        1         1        1  PASS
+4  2     3       3        3         2        2  PASS
+4  3     5       5        5         2        2  PASS
+4  4     9       9        9        22       22  PASS
+4  5    13      13       13        40       40  PASS
+4  6    17      17       17        18       18  PASS
+4  7    25      25       25      2468     2468  PASS
+4  8    33      33       33     11698    11698  PASS
+4  9    41      41       41     11426    11426  PASS
+5  1     1       1        1         1        1  PASS
+5  2     3       3        3         3        3  PASS
+5  3     5       5        5         6        6  PASS
+5  4     7       7        7         6        6  PASS
+5  5    11      11       11       342      342  PASS
+5  6    15      15       15      6570     6570  PASS
+5  7    19      19       19     32598    32598  PASS
+6  1     1       1        1         1        1  PASS
+6  2     3       3        3         4        4  PASS
+6  3     5       5        5        12       12  PASS
+6  4     7       7        7        24       24  PASS
+6  5     9       9        9        24       24  PASS
+6  6    13      13       13      4872     4872  PASS
+
+regression: stopping at first discovery, p=4 n=6 gives H=17, N=6 (correct N=18): early stop detected -> PASS
+
+ALL PASS
